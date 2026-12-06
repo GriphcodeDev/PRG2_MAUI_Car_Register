@@ -6,11 +6,13 @@
         private string manufacturer = string.Empty;
         private string model = string.Empty;
 
+
+
  
        
-        public Vehicle() 
+        public Vehicle(string registrationNumber) 
         {
-           
+           this.registrationNumber = registrationNumber;
         }
 
  
@@ -67,9 +69,6 @@
             set { this.manufacturer = value; }
         }
 
-        public override string ToString()
-        {
-            return this.registrationNumber + "\t" + "\t" + this.manufacturer + "\t" + this.model;
-        }
+        public abstract string GetDescription();
     }
 }
